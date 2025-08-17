@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Big Log</title>
+  </head>
+
+  <body>
+    <h1></h1>
+    <form method="post">
+      Usuario: <input type="number" name="id_usuario"><br>
+      Sección: <select name="seccion">
+        <option value="0">Seleccione</option>
+        <option value="admisiones">Admisiones</option>
+        <option value="biblioteca">Biblioteca</option>
+        <option value="bloque a">Bloque A</option>
+        <option value="bloque b">Bloque B</option>
+        <option value="bloque c">Bloque C</option>
+        <option value="bloque d">Bloque D</option>
+        <option value="bloque e">Bloque E</option>
+        <option value="bloque f">Bloque F</option>
+        <option value="vice">Vicerrectorias</option>
+      </select><br>
+      Estado:<br>
+      <input type="radio" name="estado" value="ok"> OK<br>
+      <input type="radio" name="estado" value="ko"> KO<br>
+      Observaciones: <textarea name="detalle"></textarea><br>
+      <input type="submit" value="Enviar">
+    </form>
+  </body>
+</html>

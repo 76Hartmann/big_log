@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Datos Guardados</title>
+</head>
+<body>
+    <h1>Registros guardados en log.csv</h1>
+    <table border="1">
+        <tr>
+            <th>ID Usuario</th>
+            <th>Sección</th>
+            <th>Estado</th>
+            <th>Observaciones</th>
+        </tr>
+        {% for fila in datos %}
+        <tr>
+            {% for valor in fila %}
+            <td>{{ valor }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="{{ url_for('index') }}">Volver al formulario</a>
+</body>
+</html>
